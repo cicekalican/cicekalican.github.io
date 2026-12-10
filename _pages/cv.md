@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+<p><a href="{{ '/files/Ali_Can_Cicek_CV.pdf' | relative_url }}" class="btn btn--primary" download>Download CV (PDF)</a></p>
+
 Education
 ======
 
